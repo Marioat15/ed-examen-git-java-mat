@@ -9,10 +9,12 @@ import com.badlogic.gdx.utils.ScreenUtils;
 
 import java.util.Random;
 
-/*  AAR
+/*  AAR 
     Esta es la clase de partida de todos los videojuegos Libgdx. Desde esta clase, que es llamada desde el lanzador
     de escritorio, de android, de html, etc... se llamarán a los demás objetos de la capa de modelo, vista o controlador
- */
+ */ 
+ 
+ //mejorar la validación de datos de entrada y añadir comentarios Javadoc
 
 /** {@link com.badlogic.gdx.ApplicationListener} implementation shared by all platforms. */
 public class Main extends ApplicationAdapter {
